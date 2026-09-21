@@ -1,18 +1,48 @@
-# Welcome to your Lovable project
+# QuickX – Peer-to-Peer Money Exchange App
 
-## Project info
+**QuickX** is a peer-to-peer money exchange application designed to make digital money transfers simple, fast, and convenient. The platform allows users to send and receive money directly between peers through a user-friendly digital interface.
+
+## 🚀 Key Features
+
+* 👤 **User Registration & Authentication** – Secure user account creation and login.
+* 💸 **Peer-to-Peer Transfers** – Send and receive money directly between users.
+* 🔄 **Transaction Management** – Track completed and pending transactions.
+* 📊 **Transaction History** – View previous transfers and payment details.
+* 🔐 **Secure Transactions** – Designed with user authentication and transaction validation.
+* 📱 **Simple & Responsive UI** – Easy-to-use interface for a smooth user experience.
+* 💰 **Balance Management** – View and manage available wallet balance.
+
+## 🛠️ Tech Stack
+
+* **Frontend:** [Add your frontend technology]
+* **Backend:** [Add your backend technology]
+* **Database:** [Add your database]
+* **Authentication:** [Add authentication technology]
+* **Tools:** Git, GitHub
+
+## 🎯 Objective
+
+The main objective of QuickX is to provide a simple digital platform for peer-to-peer money transfers while focusing on **ease of use, transaction tracking, security, and a smooth user experience**.
+
+## 🔮 Future Enhancements
+
+* QR-based payments
+* UPI integration
+* Real-time transaction notifications
+* Transaction analytics
+* Fraud detection using Machine Learning
+* Multi-language support
+* Enhanced security and transaction monitoring
+
+## 📌 Project Status
+
+**Academic / Portfolio Project**
+
+QuickX is being developed as a practical project to explore digital payment systems, application development, authentication, database management, and secure peer-to-peer transactions.
+
 
 **URL**: https://lovable.dev/projects/1ca3c298-fd00-4268-9a02-10798ac59afc
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/1ca3c298-fd00-4268-9a02-10798ac59afc) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
 
 **Use your preferred IDE**
 
@@ -60,14 +90,6 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/1ca3c298-fd00-4268-9a02-10798ac59afc) and click on Share -> Publish.
 
-## Can I connect a custom domain to my Lovable project?
 
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
